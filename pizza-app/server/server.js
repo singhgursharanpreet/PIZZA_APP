@@ -19,6 +19,7 @@ app.use((req, res, next) => {
   console.log("BODY:", req.body);
   next();
 });
+git credential-manager reject https://github.com
 
 
 // DB
